@@ -1,4 +1,4 @@
-# Hi, I'm Luka
+# Hi, I'm Parfait
 
 Final-year computer science student at FSAC, Université Hassan II de Casablanca. I'm from Rwanda and based in Casablanca. I build web and mobile products, and I work on security and infrastructure.
 
@@ -17,19 +17,4 @@ Final-year computer science student at FSAC, Université Hassan II de Casablanca
 
 **Languages I speak:** Kinyarwanda, English, French, Swahili, and some Spanish.
 
-- reach me at: umuhunguwabanyarwanda@gmail.com
-<!--
-
-**Luka33Xp/Luka33Xp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Reach me at: umuhunguwabanyarwanda@gmail.com
